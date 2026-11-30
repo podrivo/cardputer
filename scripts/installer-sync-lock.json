@@ -203,14 +203,14 @@
       "repo": "geo-tp/Cardputer-Game-Station-Emulators"
     },
     "gameboy-enhanced": {
-      "asset": "gbe_v0_79_69.bin",
+      "asset": "gbe_v0_79_70.bin",
       "assetKey": "gbe-",
-      "tag": "v0.79.69",
-      "size": 809152,
-      "file": "bins/gameboy-enhanced-v0.79.69.bin",
-      "sha256": "c4729117cabc84535647eb730748acdcfa7e0d9ac5bc771270d708e0cd4f562d",
+      "tag": "v0.79.70",
+      "size": 809184,
+      "file": "bins/gameboy-enhanced-v0.79.70.bin",
+      "sha256": "00327ea7637aea9217f68ed9f720e61fc1a5e5085028a86071b1aec161f53aa5",
       "repo": "Mr-PauI/Gameboy-Enhanced-Firmware-m5stack-cardputer-",
-      "updatedAt": "2026-11-16T16:58:29.271Z"
+      "updatedAt": "2026-11-30T20:11:47.958Z"
     },
     "ghostble": {
       "asset": "GhostBLE-Cardputer-v1.5.0.bin",
