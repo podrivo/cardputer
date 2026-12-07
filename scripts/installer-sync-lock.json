@@ -225,12 +225,12 @@
     "glide": {
       "asset": "GLIDE.bin",
       "assetKey": "glide",
-      "tag": "v3.9",
-      "size": 965888,
-      "file": "bins/glide-v3.9.bin",
-      "sha256": "2ad18a6a8e55bbd22be9834987cdf70e62d977b8b540bf0fbfbaaa7d42ecd73e",
+      "tag": "v4.0",
+      "size": 1015840,
+      "file": "bins/glide-v4.0.bin",
+      "sha256": "9f7febb977b33728ab5c0ed4e3c28687a0e486fd2a90e8bc97395d4409ff4f03",
       "repo": "CHARL3X/GLIDE-Synth-Cardputer-ADV",
-      "updatedAt": "2026-11-16T16:58:33.275Z"
+      "updatedAt": "2026-12-07T20:43:58.795Z"
     },
     "hazke": {
       "asset": "hazke-v1.4.0-cardputer.bin",
