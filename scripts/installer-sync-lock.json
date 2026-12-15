@@ -253,12 +253,12 @@
     "launcher": {
       "asset": "Launcher-m5stack-cardputer.bin",
       "assetKey": "launcher-m5stack-cardputer",
-      "tag": "3.0.0",
-      "size": 1431680,
-      "file": "bins/launcher-v3.0.0.bin",
-      "sha256": "de1f3f285f9873e4cc083c6e11281e610acfed4049e9b8381b2c752a4dc4adee",
+      "tag": "3.1.0",
+      "size": 1386928,
+      "file": "bins/launcher-v3.1.0.bin",
+      "sha256": "5f3f74c8db15e83af428aaed6e51bfe7d7d2b11f555838293a4e13e18fecb25a",
       "repo": "bmorcelli/Launcher",
-      "updatedAt": "2026-11-09T17:27:09.233Z"
+      "updatedAt": "2026-12-15T03:33:28.206Z"
     },
     "m5apps": {
       "asset": "M5Apps_2.7_full.bin",
